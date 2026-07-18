@@ -1,0 +1,6 @@
+{
+  "name": "급식 한줄평 메이커",
+  "description": "나이스 급식 API와 Gemini API를 활용해 학교 급식을 조회하고 센스 넘치는 한줄평을 받아보는 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
